@@ -1,2 +1,2 @@
 # evrock
-Wordpress Archive Management System Plugin
+Information Management System

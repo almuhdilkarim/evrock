@@ -1,0 +1,389 @@
+body{
+    background: #fff;
+}
+
+
+/* Typhography */
+a {
+    color: #6e4cd4;
+}
+
+/* Button */
+.wp-core-ui .button, 
+.wp-core-ui .button-secondary,
+.wrap .add-new-h2, 
+.wrap .add-new-h2:active, 
+.wrap .page-title-action, 
+.wrap .page-title-action:active {
+    color: #ffffff;
+    border-color: #9732d7;
+    background: #9051b7;
+}
+
+.edit-php .page-title-action {
+    /* display: none; */
+}
+
+.components-button.is-primary{
+    background: #65d71d;
+}
+
+
+.wp-core-ui .button, 
+.wp-core-ui .button-primary, 
+.wp-core-ui .button-secondary{
+    border-radius: 7px;
+    padding: 2px 15px;
+}
+
+
+
+/* Table */
+
+#menu-management .menu-edit, 
+#menu-settings-column .accordion-container, 
+.comment-ays, 
+.feature-filter, 
+.imgedit-group, 
+.manage-menus, 
+.menu-item-handle, 
+.popular-tags, 
+.stuffbox, 
+.widget-inside, 
+.widget-top, 
+.widgets-holder-wrap, 
+.wp-editor-container, 
+p.popular-tags, 
+table.widefat {
+    border: 1px solid #ebebeb;
+    box-shadow: 0px 0px 30px rgb(0 0 0 / 10%);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Panel */
+
+@media only screen and (min-width: 1200px) {
+    #wpadminbar{
+        /* display: none; */
+    }
+}
+
+
+#adminmenu, #adminmenu .wp-submenu, #adminmenuback, #adminmenuwrap {
+    width: 160px;
+    background-color: #550f83;
+}
+
+#adminmenu a,
+#adminmenu .wp-submenu a{
+    color: #fff;
+}
+
+.tablenav{
+    margin: 3em 0;
+}
+
+.tablenav-pages.no-pages{
+    margin-top:-6em;
+}
+
+
+/* Post List */
+
+.wp-list-table.posts tfoot{
+    display: none;
+}
+
+.row-actions{
+    left: 0;
+}
+
+
+
+
+
+
+
+/* Loan module */
+
+td.column-title strong {
+    left: 0;
+    float: left;
+    width: calc( 100% - 15rem );
+}
+
+.no-scroll{
+    max-height: 100vh;
+    display: block;
+    overflow: hidden;
+}
+
+#view-method,
+#loan-method, 
+#return-method{
+    background: rgb(0 0 0 / 30%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: -1;
+    transition: 200ms;
+}
+
+#view-method.active,
+#loan-method.active,
+#return-method.active{
+    opacity: 1;
+    z-index: 10000;
+    transition: opacity 200ms;
+}
+
+#view-method .wrapper,
+#loan-method .wrapper,
+#return-method .wrapper{
+    width: 50%;
+    background: #fff;
+    padding: 3em;
+    border-radius: 10px;
+}
+
+#view-method .wrapper.full {
+    width: 1000%;
+    padding: 0em;
+    max-height: 100vh;
+    display: flex;
+    overflow-y: scroll;
+}
+
+#loan-form h2{
+    margin-bottom: 1em;
+}
+
+
+#loan-form .form-row{
+    clear: both;
+}
+
+#loan-form .form-row input,
+#loan-form .form-row .label{
+    display: block;
+}
+
+#loan-form .master{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-gap: 1.5em;
+}
+
+#loan-form .button-field{
+    margin-top: 1.5em;
+}
+
+#loan-form .user{
+    position: relative;
+}
+
+#loan-form .user #selecting-user{
+    position: absolute;
+    display: none;
+    left: 0;
+}
+
+#loan-form .user #selecting-user.active{
+    display: block;
+    width: 100%;
+    background: #fff;
+    border: 1px solid #ddd;
+}
+
+#return-method #return-success,
+#loan-method #loan-success{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#return-method #return-success h1,
+#loan-method #loan-success h1 {
+    font-weight: 600;
+}
+
+#return-method #return-success h3,
+#loan-method #loan-success h3 {
+    font-weight: 400;
+}
+
+#return-method .hide,
+#loan-method .hide{
+    position: absolute !important;
+    z-index: -2 !important;
+    opacity: 0 !important;
+}
+
+
+#view-method #embed-file{
+    position: absolute;
+    width: 50vw;
+    height: 100vh;
+}
+
+#view-method #meta-view{
+    margin-left: 53vw;
+    width: 100%;
+    height: 100vh;
+}
+
+#view-method #meta-header{
+    display: grid;
+    grid-template-columns: auto 3em;
+    align-items: center;
+    margin: 2em 0;
+}
+
+#view-method #exit-viewer{
+    background-color: #ff3131;
+    display: flex;
+    align-items: center;
+    color: #fff;
+    height: 2em;
+    width: 2em;
+    justify-content: center;
+    font-size: 1.1em;
+    border-radius: 50px;
+}
+
+#view-method .field-row {
+   display: grid;
+   grid-template-columns: 180px auto;
+   border-bottom: 1px solid #ddd; 
+   font-size: 1.05em;
+   padding: 10px 0;
+  
+}
+
+#view-method .field-desc{
+    font-weight: 600;
+} 
+
+
+
+/* Circulation */
+
+.circulation .field-title{
+    width: 35%;
+}
+
+.circulation .column-purpose{
+    width: 20%;
+}
+
+.circulation .loans-detail{
+    display: none;
+}
+
+.manage-circulation .card{
+    padding: 0;
+}
+
+.manage-circulation .loaning{
+    margin-top: 2em;
+}
+
+.loan-item{
+    box-shadow: 0 0.25rem 1rem rgb(48 55 66 / 15%);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.loan-item.my-2{
+    margin-bottom: 1.25rem!important;
+    margin-top: 1.25rem!important;
+}
+
+.loan-item .accordion-header{
+    display: flex;
+}
+
+.loan-item .date{
+    width: 3em;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0.5em;
+}
+
+.loan-item .dates{
+    font-size: 2em;
+    font-weight: 600;
+}
+
+.loan-item .meta{
+    margin-left: 2em;
+}
+
+.loan-item .schedule{
+    margin-right: 1em;
+}
+
+.loan-item .drop-icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: 2em;
+}
+
+.loan-item .accordion-body{
+    padding: 0.2rem 0.4rem;
+}
+
+.loan-item .archive p{
+    margin-left: 1em;
+}
+
+.loan-item .archive .purpose{
+    margin-top: -1em;
+    border: 1px solid #ddd;
+    background-color: #eee;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.loan-item .action{
+    float: right;
+}
+
+
+/* ARTERI MIGRATE */
+/* Migration */
+
+.arteri .header{
+    display: flex;
+    align-items: center;
+}
+
+.arteri .header .title {
+    margin-left: 1em;
+}
+
+.arteri .two-column {
+    display: grid;
+    grid-template-columns: 49% 49%;
+    grid-gap: 2%;
+}
+
+
+.arteri .card{
+    border:0;
+}
+
+#page-header {
+    margin-bottom: 0;
+}

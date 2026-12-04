@@ -1,0 +1,52 @@
+
+/* General File Upload */
+
+#archive-file-main .upload-display{
+    display: grid;
+    grid-template-columns: 3em auto;
+    align-items: center;
+    margin-bottom: 2em;
+}
+
+#archive-file-main .button{
+   float: left;
+   margin-right: 5px;
+}
+
+#archive-file-main .dashicons {
+    font-size: 2.5em;
+}
+
+
+#archive-file-main.on #archive-general-file-viewer,
+#archive-file-main.on #archive-general-file-change,
+#archive-file-main.on #archive-general-file-remove
+{
+    display: block;
+}
+
+#archive-file-main.on #archive-general-file-upload {
+    display: none;
+}
+
+
+#archive-file-main.off #archive-general-file-viewer,
+#archive-file-main.off #archive-general-file-change,
+#archive-file-main.off #archive-general-file-remove
+{
+    display: none;
+}
+
+#archive-file-main.off #archive-general-file-upload {
+    display: block;
+}
+
+#archive-file-main.on .dashicons-format-aside,
+#archive-file-main.on  h3{
+    color: #7676b7;
+}
+
+#archive-file-main.off .dashicons-format-aside,
+#archive-file-main.off  h3 {
+    color: #bb6161;
+}
